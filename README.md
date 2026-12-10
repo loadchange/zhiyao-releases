@@ -2,7 +2,7 @@
 
 指遥让你用 iPhone 或 iPad 操作自己的 Mac。这里只放 Mac 端「指遥宿主」的安装包（DMG），源代码不在这个仓库。
 
-> **状态（2026-12-10）**：首个公开安装包正在准备，发布后会出现在 [Releases](https://github.com/loadchange/zhiyao-releases/releases)。安装包已完成 Developer ID 签名和 Apple 公证；网页登录上线后即发布。
+> **状态（2026-12-10）**：1.1（25）已作为预发布版本放在 [Releases](https://github.com/loadchange/zhiyao-releases/releases)，已完成 Developer ID 签名和 Apple 公证。网页登录正在开通，开通前装上后暂时无法登录；开通后它会转为正式版本。
 
 - **系统要求**：macOS 14 或更高，Apple 芯片和 Intel 的 Mac 都支持。
 - **配套 App**：iPhone 和 iPad 上的 [ZhiYao Remote](https://apps.apple.com/app/id6843611157)（App Store）。
@@ -21,7 +21,7 @@
 
 ZhiYao lets you operate your own Mac from your iPhone or iPad. This repository only hosts the installer (DMG) for the Mac side, ZhiYao Host. The source code is not here.
 
-> **Status (10 December 2026):** the first public installer is being prepared and will appear under [Releases](https://github.com/loadchange/zhiyao-releases/releases). It is already signed with Developer ID and notarized by Apple; it will be published once web sign-in is live.
+> **Status (10 December 2026):** 1.1 (25) is available under [Releases](https://github.com/loadchange/zhiyao-releases/releases) as a pre-release, signed with Developer ID and notarized by Apple. Web sign-in is being enabled; until then the app installs but cannot sign in. It becomes the regular release once sign-in is live.
 
 - **Requires** macOS 14 or later, on Apple silicon or Intel.
 - **Companion app**: [ZhiYao Remote](https://apps.apple.com/app/id6843611157) for iPhone and iPad, on the App Store.
